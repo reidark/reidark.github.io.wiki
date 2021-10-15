@@ -14,6 +14,7 @@ para compilar do google colab use:
 from kivymd.uix.pickers import MDDatePicker
 
 simples assim
+e vai funcionadr para o MDTimePicker e MDCollorPicker
 
 agora, economize as duas semanas que levei para resolver.
 Bom trabalho.
